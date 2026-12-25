@@ -42,11 +42,11 @@ My current work focuses on cfDNA/ctDNA analysis in high-grade serous ovarian can
     <td width="50%" valign="top">
       <a href="https://alvaroesteban.dev/projects/meta-analysis/"><picture>
         <source media="(prefers-color-scheme: dark)" srcset="assets/review-dark.webp">
-        <img src="assets/review-light.webp" width="100%" alt="One dot per record: 2,927 found, 42 of them highlighted as confirmed full-text decisions.">
+        <img src="assets/review-light.webp" width="100%" alt="Illustration of a blood vessel with a tumour cell, vesicles and DNA fragments among red blood cells; one fragment glows lime.">
       </picture></a>
       <br><sub>Systematic review · Meta-analysis</sub>
       <br><a href="https://alvaroesteban.dev/projects/meta-analysis/"><b>Liquid biopsy biomarkers in HGSOC</b></a>
-      <br>PROSPERO-registered evidence synthesis. One dot per record: 2,927 found, 42 full-text decisions confirmed.
+      <br>PROSPERO-registered evidence synthesis of circulating biomarkers: 2,927 records found, full-text screening in progress.
       <br><a href="https://alvaroesteban.dev/projects/meta-analysis/">View project</a>
     </td>
     <td width="50%" valign="top">
