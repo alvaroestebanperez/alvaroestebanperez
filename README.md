@@ -1,9 +1,11 @@
+<p>
 <a href="https://alvaroesteban.dev/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
     <img src="assets/banner-light.webp" width="100%" alt="Álvaro Esteban Pérez. Liquid biopsy and computational methods for ovarian cancer.">
   </picture>
 </a>
+</p>
 
 I study ovarian cancer through liquid biopsy, combining molecular biology and computational methods to understand how tumours evolve and develop treatment resistance.
 
